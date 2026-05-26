@@ -1,0 +1,6 @@
+{
+  "name": "Free Fire 2D",
+  "description": "Um jogo Battle Royale 2D completo inspirado no Free Fire, com escolha de personagens, loot, parede de gel, zona segura encolhendo e 49 bots em combate real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

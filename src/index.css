@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800;900&family=Outfit:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Orbitron", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-ff-orange: #ff5722;
+  --color-ff-yellow: #f59e0b; /* Yellow 500 gold styling */
+  --color-ff-blue: #3b82f6; /* Blue 500 cyber blue */
+  --color-geo-dark: #0c0d12;
+}
+
+@layer utilities {
+  .clip-path-polygon {
+    clip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);
+  }
+  .clip-path-card {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 15px), calc(100% - 15px) 100%, 0 100%);
+  }
+}
+
+/* Geometric Balance Theme Glares */
+.geo-radial-atmosphere {
+  background: radial-gradient(circle at 50% 40%, #1e293b 0%, #0c0d12 70%);
+}
+
+.glow-orange {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
+}
+.glow-yellow {
+  box-shadow: 0 0 15px rgba(245, 158, 11, 0.5);
+}
+.glow-blue {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.4);
+}
+
+/* Custom scrolling list for feed */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(0.95); opacity: 0.8; }
+  50% { transform: scale(1.1); opacity: 0.4; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+
+.animate-pulse-ring {
+  animation: pulse-ring 2s infinite;
+}
